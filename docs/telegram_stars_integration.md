@@ -54,8 +54,8 @@ Telegram Stars - это виртуальная валюта в экосисте�
 Для работы с Telegram Stars API требуются следующие параметры в файле `.env`:
 
 ```
-TELEGRAM_API_ID=26507863
-TELEGRAM_API_HASH=5cb6d934943762a1702333ab205d1f54
+TELEGRAM_API_ID=your_api_id_here
+TELEGRAM_API_HASH=your_api_hash_here
 TELEGRAM_BOT_TOKEN=your_bot_token
 USE_TELEGRAM_STARS=True
 ```
